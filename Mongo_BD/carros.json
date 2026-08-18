@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "CAR001",
+    "renavam": "12345678901",
+    "placa": "ABC1D23",
+    "marca": "Toyota",
+    "modelo": "Corolla Altis Hybrid",
+    "ano_fabricacao": 2023,
+    "ano_modelo": 2024,
+    "cor": "Prata",
+    "tipos_combustivel": [
+      "Gasolina",
+      "Etanol",
+      "Eletricidade"
+    ],
+    "propulsao": "Híbrida",
+    "cambio": "Automático CVT",
+    "categoria": "Sedan",
+    "quilometragem_km": 18500,
+    "status": "Ativo",
+    "filial_id": "FIL001"
+  },
+  {
+    "_id": "CAR002",
+    "renavam": "23456789012",
+    "placa": "DEF4G56",
+    "marca": "Chevrolet",
+    "modelo": "Onix Premier",
+    "ano_fabricacao": 2022,
+    "ano_modelo": 2023,
+    "cor": "Branco",
+    "tipos_combustivel": [
+      "Gasolina",
+      "Etanol"
+    ],
+    "propulsao": "Combustão interna",
+    "cambio": "Automático",
+    "categoria": "Hatch",
+    "quilometragem_km": 32700,
+    "status": "Ativo",
+    "filial_id": "FIL002"
+  },
+  {
+    "_id": "CAR003",
+    "renavam": "34567890123",
+    "placa": "GHI7J89",
+    "marca": "BYD",
+    "modelo": "Dolphin",
+    "ano_fabricacao": 2024,
+    "ano_modelo": 2025,
+    "cor": "Azul",
+    "tipos_combustivel": [
+      "Eletricidade"
+    ],
+    "propulsao": "Elétrica",
+    "cambio": "Automático de uma marcha",
+    "categoria": "Hatch",
+    "quilometragem_km": 6200,
+    "status": "Ativo",
+    "filial_id": "FIL003"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "_id": "COND001",
+    "nome": "Ana Souza",
+    "cpf": "11122233344",
+    "numero_cnh": "12345678901",
+    "categoria_cnh": "B",
+    "validade_cnh": "2029-05-20",
+    "data_nascimento": "1992-08-14",
+    "telefone": "+55 19 99999-1001",
+    "email": "ana.souza@example.com",
+    "cliente_id": null,
+    "carros_autorizados": ["CAR001", "CAR003"]
+  },
+  {
+    "_id": "COND002",
+    "nome": "Bruno Lima",
+    "cpf": "22233344455",
+    "numero_cnh": "23456789012",
+    "categoria_cnh": "AB",
+    "validade_cnh": "2028-11-03",
+    "data_nascimento": "1987-02-25",
+    "telefone": "+55 19 99999-1002",
+    "email": "bruno.lima@example.com",
+    "cliente_id": "CLI002",
+    "carros_autorizados": ["CAR002"]
+  },
+  {
+    "_id": "COND003",
+    "nome": "Carla Mendes",
+    "cpf": "33344455566",
+    "numero_cnh": "34567890123",
+    "categoria_cnh": "B",
+    "validade_cnh": "2030-01-17",
+    "data_nascimento": "1995-06-09",
+    "telefone": "+55 19 99999-1003",
+    "email": "carla.mendes@example.com",
+    "cliente_id": null,
+    "carros_autorizados": ["CAR001", "CAR002"]
+  }
+]

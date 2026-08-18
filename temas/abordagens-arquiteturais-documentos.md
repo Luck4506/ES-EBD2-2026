@@ -52,7 +52,7 @@ Exemplo simples de documento:
 }
 ```
 
-Esse exemplo mostra uma característica importante: o endereço não está em uma tabela separada. Ele está aninhado dentro do documento do cliente.
+Esse exemplo mostra uma característica importante: o endereço não está em uma tabela/coleção separada. Ele está aninhado dentro do documento do cliente.
 
 Isso pode ser bom ou ruim. A qualidade da decisão depende do contexto.
 
@@ -64,7 +64,7 @@ Um agregado é um conjunto de dados que faz sentido ser tratado como uma unidade
 
 Exemplos:
 
-- um `Pedido` com seus `itens`;
+- um `Pedido` com seus `itens`; _não existe itens sem pedido_
 - um `Cliente` com seus `enderecos`;
 - um `Produto` com suas `imagens`;
 - uma `Postagem` com seus `comentarios`;
